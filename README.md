@@ -1,5 +1,5 @@
 <div align="center">
-<img width="200" height="auto" alt="AgriNex Logo" src="./public/agrinex_B.png" />
+<img width="200" height="auto" alt="AgriNex Logo" src="./public/agrinex_W.png" />
 
 # Agrinext Farmer App
 

@@ -1,0 +1,6 @@
+{
+  "name": "AgriNext-Farmer",
+  "description": "Next-Generation Agricultural Ecosystem",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["AGRICULTURAL_AI_FEATURES"]
+}
